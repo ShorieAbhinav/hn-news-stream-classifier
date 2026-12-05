@@ -1,0 +1,17 @@
+Hacker News maximum ID=50540679; resuming after ID=50540679
+Traceback (most recent call last):
+  File "/home/skparratt/CS4371_GP1_Work_20261117/src/produce_hn.py", line 101, in main
+    time.sleep(args.poll_seconds)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/skparratt/CS4371_GP1_Work_20261117/src/produce_hn.py", line 110, in <module>
+    main()
+  File "/home/skparratt/CS4371_GP1_Work_20261117/src/produce_hn.py", line 103, in main
+    print(f"Interrupted after {total} messages; last item ID={last_seen}")
+                              ^^^^^^^
+KeyboardInterrupt

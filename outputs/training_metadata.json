@@ -1,0 +1,15 @@
+{
+  "dataset": "fancyzhx/ag_news",
+  "training_rows": 120000,
+  "class_counts": {
+    "Sports": 30000,
+    "World": 30000,
+    "Sci/Tech": 30000,
+    "Business": 30000
+  },
+  "num_features": 16384,
+  "max_iter": 20,
+  "min_doc_freq": 2,
+  "reg_param": 0.08,
+  "model_path": "outputs/agnews_pipeline_model"
+}

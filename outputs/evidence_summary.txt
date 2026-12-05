@@ -1,0 +1,7 @@
+Original Hacker News archive: 1,500 records; batch cleaning retained 1,498 distinct nonempty texts.
+AG News training: 120,000 articles, 30,000 each in World, Sports, Business and Sci/Tech.
+Predicted batch counts: World 82; Sports 133; Business 193; Sci/Tech 1,090.
+Human review: 50 rows; 38 applicable, 12 None of these, 31 correct, 7 errors; accuracy 81.578947%.
+The supplied evaluation_50.csv contains the completed reference labels reviewed by Abhinav Shorie.
+Kibana: original chart plus four timestamped continuation captures, with paired source measurements.
+Live classification evidence: recorded microbatches and checkpoint-resumption logs.

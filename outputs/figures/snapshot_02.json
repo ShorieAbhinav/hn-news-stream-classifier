@@ -1,0 +1,50 @@
+{
+  "recorded_utc": "2026-11-17T16:20:59.328145+00:00",
+  "topic1_end_offset": 1590,
+  "topic2_end_offset": 2369,
+  "elasticsearch_documents": 1172,
+  "max_batch_id": 3,
+  "latest_entity_update": "2026-11-17T16:20:44.000Z",
+  "entities": [
+    {
+      "entity": "ai",
+      "count": 82
+    },
+    {
+      "entity": "apple",
+      "count": 43
+    },
+    {
+      "entity": "linux",
+      "count": 42
+    },
+    {
+      "entity": "windows",
+      "count": 34
+    },
+    {
+      "entity": "claude",
+      "count": 26
+    },
+    {
+      "entity": "us",
+      "count": 25
+    },
+    {
+      "entity": "microsoft",
+      "count": 23
+    },
+    {
+      "entity": "nvidia",
+      "count": 23
+    },
+    {
+      "entity": "llm",
+      "count": 21
+    },
+    {
+      "entity": "api",
+      "count": 18
+    }
+  ]
+}

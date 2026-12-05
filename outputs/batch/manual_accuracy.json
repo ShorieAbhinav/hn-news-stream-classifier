@@ -1,0 +1,8 @@
+{
+  "total_hand_labeled": 50,
+  "fit_one_of_four": 38,
+  "none_of_these": 12,
+  "correct_of_four": 31,
+  "accuracy_on_applicable_messages": 0.8157894736842105,
+  "errors_on_applicable_messages": 7
+}

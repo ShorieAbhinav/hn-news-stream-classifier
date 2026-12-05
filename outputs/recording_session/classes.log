@@ -1,0 +1,216 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+26/11/17 18:58:46 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/17 18:58:49 INFO SparkContext: Running Spark version 4.0.1
+26/11/17 18:58:49 INFO SparkContext: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/11/17 18:58:49 INFO SparkContext: Java version 17.0.21.0.3
+26/11/17 18:58:49 INFO ResourceUtils: ==============================================================
+26/11/17 18:58:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/17 18:58:49 INFO ResourceUtils: ==============================================================
+26/11/17 18:58:49 INFO SparkContext: Submitted application: CS4371-Part2-Live-Classification
+26/11/17 18:58:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/17 18:58:49 INFO ResourceProfile: Limiting resource is cpu
+26/11/17 18:58:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/17 18:58:49 INFO SecurityManager: Changing view acls to: skparratt
+26/11/17 18:58:49 INFO SecurityManager: Changing modify acls to: skparratt
+26/11/17 18:58:49 INFO SecurityManager: Changing view acls groups to: skparratt
+26/11/17 18:58:49 INFO SecurityManager: Changing modify acls groups to: skparratt
+26/11/17 18:58:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: skparratt groups with view permissions: EMPTY; users with modify permissions: skparratt; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/17 18:58:50 INFO Utils: Successfully started service 'sparkDriver' on port 46847.
+26/11/17 18:58:50 INFO SparkEnv: Registering MapOutputTracker
+26/11/17 18:58:50 INFO SparkEnv: Registering BlockManagerMaster
+26/11/17 18:58:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/17 18:58:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/17 18:58:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/17 18:58:51 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-25ce6d11-1523-4394-8ade-e67e739549c1
+26/11/17 18:58:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/17 18:58:51 INFO JettyUtils: Start Jetty 127.0.0.1:4041 for SparkUI
+26/11/17 18:58:52 INFO Utils: Successfully started service 'SparkUI' on port 4041.
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://localhost:46847/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.12.0.jar at spark://localhost:46847/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar at spark://localhost:46847/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar at spark://localhost:46847/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.9.1.jar at spark://localhost:46847/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar at spark://localhost:46847/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar at spark://localhost:46847/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at spark://localhost:46847/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar at spark://localhost:46847/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.16.jar at spark://localhost:46847/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SparkContext: Added JAR file:///home/skparratt/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar at spark://localhost:46847/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1794963529632
+26/11/17 18:58:52 INFO SecurityManager: Changing view acls to: skparratt
+26/11/17 18:58:52 INFO SecurityManager: Changing modify acls to: skparratt
+26/11/17 18:58:52 INFO SecurityManager: Changing view acls groups to: skparratt
+26/11/17 18:58:52 INFO SecurityManager: Changing modify acls groups to: skparratt
+26/11/17 18:58:52 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: skparratt groups with view permissions: EMPTY; users with modify permissions: skparratt; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/17 18:58:52 INFO Executor: Starting executor ID driver on host localhost
+26/11/17 18:58:52 INFO Executor: OS info Linux, 6.18.33.2-microsoft-standard-WSL2, amd64
+26/11/17 18:58:52 INFO Executor: Java version 17.0.21.0.3
+26/11/17 18:58:52 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/17 18:58:52 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@3612c54d for default.
+26/11/17 18:58:53 INFO Executor: Fetching spark://localhost:46847/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1794963529632
+26/11/17 18:58:53 INFO TransportClientFactory: Successfully created connection to localhost/127.0.0.1:46847 after 55 ms (0 ms spent in bootstraps)
+26/11/17 18:58:53 INFO Utils: Fetching spark://localhost:46847/jars/org.lz4_lz4-java-1.8.0.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp1483789313263462566.tmp
+26/11/17 18:58:53 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.lz4_lz4-java-1.8.0.jar to class loader default
+26/11/17 18:58:53 INFO Executor: Fetching spark://localhost:46847/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar with timestamp 1794963529632
+26/11/17 18:58:53 INFO Utils: Fetching spark://localhost:46847/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp8902190386846491803.tmp
+26/11/17 18:58:53 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.apache.spark_spark-sql-kafka-0-10_2.13-4.0.1.jar to class loader default
+26/11/17 18:58:53 INFO Executor: Fetching spark://localhost:46847/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1794963529632
+26/11/17 18:58:53 INFO Utils: Fetching spark://localhost:46847/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp4300058345365369210.tmp
+26/11/17 18:58:53 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+26/11/17 18:58:53 INFO Executor: Fetching spark://localhost:46847/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar with timestamp 1794963529632
+26/11/17 18:58:53 INFO Utils: Fetching spark://localhost:46847/jars/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp9410634242795952238.tmp
+26/11/17 18:58:54 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.apache.hadoop_hadoop-client-runtime-3.4.1.jar to class loader default
+26/11/17 18:58:54 INFO Executor: Fetching spark://localhost:46847/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar with timestamp 1794963529632
+26/11/17 18:58:54 INFO Utils: Fetching spark://localhost:46847/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp10800401591517956361.tmp
+26/11/17 18:58:54 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.scala-lang.modules_scala-parallel-collections_2.13-1.2.0.jar to class loader default
+26/11/17 18:58:54 INFO Executor: Fetching spark://localhost:46847/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar with timestamp 1794963529632
+26/11/17 18:58:54 INFO Utils: Fetching spark://localhost:46847/jars/org.xerial.snappy_snappy-java-1.1.10.7.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp6514232725926507225.tmp
+26/11/17 18:58:55 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.xerial.snappy_snappy-java-1.1.10.7.jar to class loader default
+26/11/17 18:58:55 INFO Executor: Fetching spark://localhost:46847/jars/org.apache.kafka_kafka-clients-3.9.1.jar with timestamp 1794963529632
+26/11/17 18:58:55 INFO Utils: Fetching spark://localhost:46847/jars/org.apache.kafka_kafka-clients-3.9.1.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp8432930866874117596.tmp
+26/11/17 18:58:55 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.apache.kafka_kafka-clients-3.9.1.jar to class loader default
+26/11/17 18:58:55 INFO Executor: Fetching spark://localhost:46847/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar with timestamp 1794963529632
+26/11/17 18:58:55 INFO Utils: Fetching spark://localhost:46847/jars/org.apache.hadoop_hadoop-client-api-3.4.1.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp18076243569961498479.tmp
+26/11/17 18:58:56 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.apache.hadoop_hadoop-client-api-3.4.1.jar to class loader default
+26/11/17 18:58:56 INFO Executor: Fetching spark://localhost:46847/jars/org.slf4j_slf4j-api-2.0.16.jar with timestamp 1794963529632
+26/11/17 18:58:56 INFO Utils: Fetching spark://localhost:46847/jars/org.slf4j_slf4j-api-2.0.16.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp8279606602326612932.tmp
+26/11/17 18:58:56 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.slf4j_slf4j-api-2.0.16.jar to class loader default
+26/11/17 18:58:56 INFO Executor: Fetching spark://localhost:46847/jars/org.apache.commons_commons-pool2-2.12.0.jar with timestamp 1794963529632
+26/11/17 18:58:56 INFO Utils: Fetching spark://localhost:46847/jars/org.apache.commons_commons-pool2-2.12.0.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp9698654877859547548.tmp
+26/11/17 18:58:56 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.apache.commons_commons-pool2-2.12.0.jar to class loader default
+26/11/17 18:58:56 INFO Executor: Fetching spark://localhost:46847/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar with timestamp 1794963529632
+26/11/17 18:58:56 INFO Utils: Fetching spark://localhost:46847/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to /tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/fetchFileTemp12382436541704624125.tmp
+26/11/17 18:58:56 INFO Executor: Adding file:/tmp/spark-42d34de1-af0c-4612-98d9-fbfdfcdb9527/userFiles-b4ac92f1-037c-40ba-8189-293452a4e139/org.apache.spark_spark-token-provider-kafka-0-10_2.13-4.0.1.jar to class loader default
+26/11/17 18:58:56 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 38947.
+26/11/17 18:58:56 INFO NettyBlockTransferService: Server created on localhost 127.0.0.1:38947
+26/11/17 18:58:56 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/17 18:58:56 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, localhost, 38947, None)
+26/11/17 18:58:56 INFO BlockManagerMasterEndpoint: Registering block manager localhost:38947 with 204.0 MiB RAM, BlockManagerId(driver, localhost, 38947, None)
+26/11/17 18:58:56 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, localhost, 38947, None)
+26/11/17 18:58:56 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, localhost, 38947, None)
+26/11/17 18:59:18 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+Live class counts from SAME fitted model; press Ctrl+C to stop
+26/11/17 19:00:34 WARN HDFSBackedStateStoreProvider: The state for version 5 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/11/17 19:00:34 WARN HDFSBackedStateStoreProvider: The state for version 5 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/11/17 19:00:34 WARN HDFSBackedStateStoreProvider: The state for version 5 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/11/17 19:00:35 WARN HDFSBackedStateStoreProvider: The state for version 5 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |98   |
+|Sci/Tech       |1266 |
+|Sports         |160  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 6
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |98   |
+|Sci/Tech       |1268 |
+|Sports         |160  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 7
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |98   |
+|Sci/Tech       |1271 |
+|Sports         |160  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 8
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |98   |
+|Sci/Tech       |1272 |
+|Sports         |160  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 9
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |98   |
+|Sci/Tech       |1273 |
+|Sports         |160  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 10
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |98   |
+|Sci/Tech       |1276 |
+|Sports         |160  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 11
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |99   |
+|Sci/Tech       |1281 |
+|Sports         |161  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 12
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |99   |
+|Sci/Tech       |1283 |
+|Sports         |161  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 13
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |247  |
+|World          |99   |
+|Sci/Tech       |1285 |
+|Sports         |162  |
++---------------+-----+
+
+-------------------------------------------
+Batch: 14
+-------------------------------------------
++---------------+-----+
+|predicted_label|count|
++---------------+-----+
+|Business       |248  |
+|World          |99   |
+|Sci/Tech       |1288 |
+|Sports         |162  |
++---------------+-----+
+

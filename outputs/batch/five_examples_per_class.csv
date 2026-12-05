@@ -1,0 +1,21 @@
+predicted_class,message_id,text,predicted_probability
+Business,50529642,"So you got VAC-banned likely because of cheating, and you bypassed it?",0.474965
+Business,50529150,Greate work! Now we don't need to use SaaS paying every month.,0.484649
+Business,50529567,Sovereignty of Reproduction: Power over an Infrastructure That Is Learning,0.405154
+Business,50529057,Ops Needs Friction,0.331469
+Business,50528241,"Yes and is generally how I train it for our videographers. Reference colours and exposure in the target space using a lut on body or on the viewfinder, recording in Log or even Raw because we can change it in post. Usually the LUT it was shot on is in the metadata.",0.537817
+Sci/Tech,50529577,"I wonder if any Japanese humor publishers have thought of something similar to this: https://www.reddit.com/r/nyc/comments/23dev1/judgemental_nyc... You'd probably need a deep level of local cultural understanding to 'get' any of it... But even as a person who only spends part of the time in NYC, I can 'get' why the gowanus canal area is marked as sludge, or other regionally specific humorous labels.",0.596266
+Sci/Tech,50528504,"MUD: Maybe... Uh, Dunno",0.338594
+Sci/Tech,50528515,"In the long term EMT is roughly accurate. In the short term, it doesn’t describe the market, which is prone to panic and delusion. It overshoots in both directions.",0.343361
+Sci/Tech,50529299,"> Wanting agents to act like you is wrong. Not to nitpick, but not only it is not wrong, it's like most of their value , and notably, it's also what the word ""agent"" means . My ""agent"" is someone (or something) that stands in for me, acts in my name and in my interests. There's little point in hiring (or building) an agent, if you're never going to let it act in your name in anything. While I understand (and like, and use to the extent it's practical) of keeping agent and personal identities separate, letting the agents impersonate me is necessary , because commercial services abhore end-user automation, and purposefully do not support delegating any and all actions I can take to automation. It's a problem as old as time, predates ""AI agents"" by forever.",0.511759
+Sci/Tech,50528456,This is addressed in TFA.,0.355377
+Sports,50529624,AI Race: an adaptation of Magical Athlete board game,0.742196
+Sports,50528336,did modems change between 2019 and now?,0.303155
+Sports,50529646,"this is ultimately the right approach. You are going to get more mileage by giving your agent a specific set of tools and operations it can freely access and restrict the rest. Ive also found that any dynamic rejections pollute the context and may lead the agent to go find worse workarounds. Put your agent in a restricted but fixed environment, and let it do its task. Anything else is mostly theatre and token burn.",0.614871
+Sports,50528738,Completely unnecessary spoiler. Wtf,0.346948
+Sports,50528841,Joyce in Bloom (2011),0.447175
+World,50529735,Jordan and Iraq block Telegram app over national security concerns,0.295574
+World,50528926,"There are plenty of real people making plenty of non-disingenuous calls to slow, so something in your analysis is off!",0.376324
+World,50529518,"Start by evicting boomers owning 2+ vacation houses/apartments. Then retake houses bought by foreigners living abroad using them as unoccupied financial vessels and not even renting them, doing that alone would open up 100k+ spots in SF, NYC, etc.",0.51995
+World,50529073,`(try { foo?.bar?.baz? }).unwrap_or(0)` is maybe more understandable at a glance than the closure version but still more verbose than other languages.,0.444995
+World,50529017,"Expecting a full gamut is unreasonable when you consider what it would mean: huge brightness for blue and red, artificial limiting of green. Our eyes are simply more sensitive to yellowish green. Any reasonable tech will have a gamut that is tented towards green.",0.380787

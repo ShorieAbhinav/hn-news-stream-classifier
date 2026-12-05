@@ -1,0 +1,15 @@
+{
+  "original_jsonl_sha256": "286067d0cc19bdaef772a37b2a2d4a0f5164087bdf462b686c74775ef74002e7",
+  "original_rows": 1500,
+  "distinct_continuation_rows": 270,
+  "original_producer_cursor_preserved": true,
+  "original_entity_checkpoint_metadata_present": true,
+  "original_entity_checkpoint_commits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}
